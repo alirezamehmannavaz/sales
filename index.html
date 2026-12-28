@@ -1,0 +1,1946 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>هاب رشد فروش | مسیر یکپارچه تبلیغات و زیرساخت فروشگاه‌های اینترنتی</title>
+
+  <!-- فونت وزیرمتن از گوگل فونت -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Vazirmatn', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            charcoal: {
+              950: '#101211',
+              900: '#141615',
+              800: '#1E1E1E',
+              700: '#272928',
+            },
+            forest: {
+              900: '#182F2B',
+              800: '#1F3B36',
+              700: '#264540',
+              600: '#2F554F',
+            },
+            mint: {
+              400: '#4ADE80',
+              300: '#6EE7B7',
+            },
+            gold: {
+              400: '#E5C17B',
+              500: '#D4AC5D',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* تنظیمات پایه تایپوگرافی و اسکرول */
+    body {
+      font-family: 'Vazirmatn', sans-serif;
+      background-color: #141615;
+      color: #F3F4F6;
+      overflow-x: hidden;
+    }
+
+    /* خطوط جداکننده ظریف */
+    .hairline {
+      border-color: rgba(255, 255, 255, 0.08);
+    }
+
+    /* افکت شیشه‌ای هدر و کارت‌ها */
+    .glass-header {
+      background: rgba(20, 22, 21, 0.82);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+
+    /* درخشش ملایم پس‌زمینه هیرو */
+    .hero-glow {
+      background: radial-gradient(circle at 50% 0%, rgba(38, 69, 64, 0.45) 0%, rgba(20, 22, 21, 0) 68%);
+    }
+
+    /* اسکرول‌بار سفارشی برای جدول‌ها در موبایل */
+    .custom-scroll::-webkit-scrollbar {
+      height: 6px;
+      width: 6px;
+    }
+    .custom-scroll::-webkit-scrollbar-track {
+      background: #141615;
+      border-radius: 9999px;
+    }
+    .custom-scroll::-webkit-scrollbar-thumb {
+      background: #264540;
+      border-radius: 9999px;
+    }
+
+    /* انیمیشن نرم باز شدن پنل‌ها */
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .animate-fade-slide {
+      animation: fadeSlideUp 0.3s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-forest-700 selection:text-mint-300">
+
+  <!-- ==================== هدر چسبان مینیمال ==================== -->
+  <header class="sticky top-0 z-40 glass-header border-b hairline">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-18 py-3.5">
+        <!-- لوگو و نام برند -->
+        <a href="#" class="flex items-center gap-3 group">
+          <div class="w-10 h-10 rounded-xl bg-forest-800 border border-mint-400/20 flex items-center justify-center shadow-lg shadow-black/20 group-hover:border-mint-400/50 transition-colors">
+            <svg class="w-5 h-5 text-mint-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 17l6-6 4 4 8-8" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 7h6v6" />
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span data-config="brandName" class="text-base sm:text-lg font-bold text-gray-100 tracking-tight">هاب رشد فروش</span>
+            <span class="text-[11px] text-gray-400 hidden sm:block">زیرساخت و تبلیغات فروشگاه‌های اینترنتی</span>
+          </div>
+        </a>
+
+        <!-- منوی ناوبری دسکتاپ -->
+        <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-gray-300">
+          <a href="#smart-selector" class="hover:text-mint-300 transition-colors">انتخاب هوشمند</a>
+          <a href="#services" class="hover:text-mint-300 transition-colors">سرویس‌ها</a>
+          <a href="#channels-catalog" class="hover:text-mint-300 transition-colors">تعرفه کانال‌ها</a>
+          <a href="#comparison" class="hover:text-mint-300 transition-colors">جدول مقایسه</a>
+          <a href="#faq" class="hover:text-mint-300 transition-colors">سوالات متداول</a>
+        </nav>
+
+        <!-- دکمه اقدام اصلی + دکمه منوی موبایل -->
+        <div class="flex items-center gap-3">
+          <a
+            data-telegram="telegramId"
+            href="https://t.me/Alireza_mehmannavaz"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-mint-400 hover:bg-mint-300 text-charcoal-950 font-bold text-sm transition-all shadow-lg shadow-mint-400/10"
+          >
+            <span>استعلام تبلیغات در تلگرام</span>
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18" />
+            </svg>
+          </a>
+
+          <!-- دکمه همبرگری موبایل -->
+          <button
+            id="mobileMenuBtn"
+            type="button"
+            aria-label="باز کردن منو"
+            class="md:hidden p-2.5 rounded-xl bg-charcoal-800 border hairline text-gray-200 hover:text-mint-300 transition-colors"
+          >
+            <svg id="menuIconOpen" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="menuIconClose" class="w-5 h-5 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- منوی کشویی موبایل -->
+      <div id="mobileMenu" class="hidden md:hidden pb-4 pt-2 border-t hairline space-y-2">
+        <a href="#smart-selector" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm text-gray-200 hover:bg-charcoal-800">انتخاب هوشمند</a>
+        <a href="#services" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm text-gray-200 hover:bg-charcoal-800">سرویس‌ها</a>
+        <a href="#channels-catalog" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm text-gray-200 hover:bg-charcoal-800">تعرفه کانال‌ها</a>
+        <a href="#comparison" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm text-gray-200 hover:bg-charcoal-800">جدول مقایسه</a>
+        <a href="#faq" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm text-gray-200 hover:bg-charcoal-800">سوالات متداول</a>
+        <a
+          data-telegram="telegramId"
+          href="https://t.me/Alireza_mehmannavaz"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="block w-full mt-2 px-4 py-3 rounded-xl bg-mint-400 text-charcoal-950 font-bold text-sm text-center"
+        >
+          استعلام تبلیغات در تلگرام
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== بخش هیرو ==================== -->
+    <section class="relative hero-glow pt-16 pb-20 sm:pt-24 sm:pb-28 border-b hairline">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <!-- نشان کوچک بالا -->
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-forest-800/80 border border-mint-400/20 text-mint-300 text-xs sm:text-sm font-medium mb-7">
+          <span class="w-2 h-2 rounded-full bg-mint-400 animate-pulse"></span>
+          <span>مسیر یکپارچه رشد برای فروشگاه‌های اینترنتی</span>
+        </div>
+
+        <!-- تیتر اصلی -->
+        <h1 class="text-3xl sm:text-5xl lg:text-[54px] font-extrabold text-gray-100 leading-[1.35] tracking-tight mb-6">
+          بودجه تبلیغاتی را هدفمند خرج کنید،
+          <span class="text-mint-300 block sm:inline">نه با آزمون و خطا</span>
+        </h1>
+
+        <!-- زیرتیتر -->
+        <p class="max-w-3xl mx-auto text-base sm:text-lg text-gray-400 leading-relaxed mb-10">
+          از جذب مشتری با تبلیغات گسترده کانالی تا تبدیل و نگهداری مشتری در پیام‌رسان‌ها و زیرساخت فروشگاهی بدون دردسر؛ همه در یک جا با امتیازهای اختصاصی.
+        </p>
+
+        <!-- دکمه‌های اقدام -->
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-14">
+          <a
+            href="#smart-selector"
+            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-mint-400 hover:bg-mint-300 text-charcoal-950 font-bold text-sm sm:text-base transition-all shadow-xl shadow-mint-400/15"
+          >
+            <span>مقایسه و انتخاب راهکار</span>
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 13.5L12 21m0 0l-7.5-7.5M12 21V3" />
+            </svg>
+          </a>
+          <a
+            data-telegram="telegramId"
+            href="https://t.me/Alireza_mehmannavaz"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-charcoal-800 hover:bg-forest-800 text-gray-100 border hairline hover:border-mint-400/30 font-semibold text-sm sm:text-base transition-all"
+          >
+            <span>استعلام تبلیغات گسترده در تلگرام</span>
+          </a>
+        </div>
+
+        <!-- سه مزیت کلیدی زیر دکمه‌ها -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-4xl mx-auto text-right">
+          <div class="flex items-center gap-3 p-4 rounded-2xl bg-charcoal-800/70 border hairline">
+            <div class="w-9 h-9 rounded-lg bg-gold-400/15 text-gold-400 flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 14l6-6m-5.5.5h.01m4.99 5h.01M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16l3.5-2 3.5 2 3.5-2 3.5 2z" />
+              </svg>
+            </div>
+            <span class="text-xs sm:text-sm font-medium text-gray-200">۵٪ تخفیف اختصاصی روی پرتال</span>
+          </div>
+
+          <div class="flex items-center gap-3 p-4 rounded-2xl bg-charcoal-800/70 border hairline">
+            <div class="w-9 h-9 rounded-lg bg-forest-700/80 text-mint-300 flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z" />
+              </svg>
+            </div>
+            <span class="text-xs sm:text-sm font-medium text-gray-200">اجرای یکپارچه تبلیغات کانالی با بودجه اقتصادی</span>
+          </div>
+
+          <div class="flex items-center gap-3 p-4 rounded-2xl bg-charcoal-800/70 border hairline">
+            <div class="w-9 h-9 rounded-lg bg-forest-700/80 text-mint-300 flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+              </svg>
+            </div>
+            <span class="text-xs sm:text-sm font-medium text-gray-200">راهنمایی رایگان انتخاب کانال مناسب صنف شما</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== انتخابگر هوشمند دغدغه ==================== -->
+    <section id="smart-selector" class="py-20 sm:py-24 border-b hairline">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="text-xs font-semibold text-mint-300 tracking-wide">انتخاب هوشمند مسیر</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-gray-100 mt-2 mb-3">
+            الان کدام دغدغه برای فروشگاه شما اولویت دارد؟
+          </h2>
+          <p class="text-sm sm:text-base text-gray-400">
+            روی چالش اصلی فعلی خود کلیک کنید تا دقیق‌ترین راهکار متناسب با شرایط فروشگاهتان نمایش داده شود.
+          </p>
+        </div>
+
+        <!-- کارت‌های قابل انتخاب -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-8">
+          <!-- گزینه ۱ -->
+          <button
+            type="button"
+            data-need="traffic"
+            onclick="selectNeed('traffic')"
+            class="need-card text-right p-6 rounded-2xl bg-charcoal-800 border hairline hover:border-mint-400/40 transition-all cursor-pointer flex flex-col justify-between gap-4"
+          >
+            <div class="flex items-center justify-between">
+              <span class="w-10 h-10 rounded-xl bg-forest-800 text-mint-300 flex items-center justify-center font-bold text-sm">۰۱</span>
+              <span class="need-indicator w-5 h-5 rounded-full border-2 border-gray-600 flex items-center justify-center transition-colors">
+                <span class="w-2.5 h-2.5 rounded-full bg-mint-400 opacity-0 transition-opacity"></span>
+              </span>
+            </div>
+            <div>
+              <h3 class="text-base sm:text-lg font-bold text-gray-100 leading-snug mb-2">
+                نیاز به بازدید و فروش سریع با بودجه کم دارم
+              </h3>
+              <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+                می‌خواهم محصول یا تخفیف فروشگاهم سریع دیده شود و بدون ریسک بالا بازخورد بگیرم.
+              </p>
+            </div>
+          </button>
+
+          <!-- گزینه ۲ -->
+          <button
+            type="button"
+            data-need="retention"
+            onclick="selectNeed('retention')"
+            class="need-card text-right p-6 rounded-2xl bg-charcoal-800 border hairline hover:border-mint-400/40 transition-all cursor-pointer flex flex-col justify-between gap-4"
+          >
+            <div class="flex items-center justify-between">
+              <span class="w-10 h-10 rounded-xl bg-forest-800 text-mint-300 flex items-center justify-center font-bold text-sm">۰۲</span>
+              <span class="need-indicator w-5 h-5 rounded-full border-2 border-gray-600 flex items-center justify-center transition-colors">
+                <span class="w-2.5 h-2.5 rounded-full bg-mint-400 opacity-0 transition-opacity"></span>
+              </span>
+            </div>
+            <div>
+              <h3 class="text-base sm:text-lg font-bold text-gray-100 leading-snug mb-2">
+                مشتری جذب می‌کنم ولی در پیام‌رسان‌ها ریزش دارم
+              </h3>
+              <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+                پاسخگویی پراکنده است یا می‌خواهم برای مخاطبان هدفمند در پیام‌رسان‌ها پیام فروش بفرستم.
+              </p>
+            </div>
+          </button>
+
+          <!-- گزینه ۳ -->
+          <button
+            type="button"
+            data-need="infra"
+            onclick="selectNeed('infra')"
+            class="need-card text-right p-6 rounded-2xl bg-charcoal-800 border hairline hover:border-mint-400/40 transition-all cursor-pointer flex flex-col justify-between gap-4"
+          >
+            <div class="flex items-center justify-between">
+              <span class="w-10 h-10 rounded-xl bg-forest-800 text-gold-400 flex items-center justify-center font-bold text-sm">۰۳</span>
+              <span class="need-indicator w-5 h-5 rounded-full border-2 border-gray-600 flex items-center justify-center transition-colors">
+                <span class="w-2.5 h-2.5 rounded-full bg-mint-400 opacity-0 transition-opacity"></span>
+              </span>
+            </div>
+            <div>
+              <h3 class="text-base sm:text-lg font-bold text-gray-100 leading-snug mb-2">
+                سایت فعلی کنده، خطا میده یا هزینه نگهداریش بالاست
+              </h3>
+              <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
+                از درگیری فنی و هزینه‌های جانبی خسته‌ام و به زیرساخت سریع یا لندینگ فروش آماده نیاز دارم.
+              </p>
+            </div>
+          </button>
+        </div>
+
+        <!-- پنل پیشنهاد اختصاصی (پویا با جاوااسکریپت) -->
+        <div id="recommendationPanel" class="rounded-2xl bg-gradient-to-l from-forest-800/90 to-charcoal-800 border border-mint-400/25 p-6 sm:p-8 shadow-2xl shadow-black/30 animate-fade-slide">
+          <!-- محتوا توسط جاوااسکریپت پر می‌شود -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== شبکه سرویس‌های اصلی (قیف رشد) ==================== -->
+    <section id="services" class="py-20 sm:py-24 border-b hairline bg-charcoal-950/40">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <span class="text-xs font-semibold text-mint-300 tracking-wide">سرویس‌های یکپارچه هاب</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-gray-100 mt-2 mb-3">
+            سه ستون اصلی برای رشد پایدار فروش آنلاین
+          </h2>
+          <p class="text-sm sm:text-base text-gray-400">
+            هر سرویس یک حلقه مشخص از مسیر فروش شما را پوشش می‌دهد؛ می‌توانید از همان حلقه‌ای شروع کنید که امروز بیشترین اثر را دارد.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <!-- کارت ۱: جذب مخاطب - تبلیغات گسترده در کانال‌ها -->
+          <article class="flex flex-col justify-between rounded-2xl bg-charcoal-800 border hairline hover:border-mint-400/30 p-7 transition-all">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-5">
+                <span class="text-xs font-bold text-gray-400">۱. جذب مخاطب</span>
+                <span class="px-3 py-1 rounded-full bg-forest-700/80 text-mint-300 text-xs font-semibold border border-mint-400/20">
+                  سفارش مستقیم و اقتصادی
+                </span>
+              </div>
+
+              <h3 class="text-xl font-extrabold text-gray-100 mb-3">تبلیغات گسترده در کانال‌ها</h3>
+              <p class="text-sm text-gray-400 leading-relaxed mb-6">
+                معرفی سریع محصولات و کمپین‌های فروش در شبکه کانال‌های مرتبط با مخاطبان شما، بدون نیاز به مذاکره با ده‌ها ادمین.
+              </p>
+
+              <ul class="space-y-3 text-sm text-gray-300 mb-8">
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-5 h-5 text-mint-400 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                  <span>شروع با بودجه کم و بدون ریسک بالا</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-5 h-5 text-mint-400 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                  <span>انتخاب کانال‌های متناسب با صنف و محصول شما</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-5 h-5 text-mint-400 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                  <span>اجرای یکپارچه بدون درگیری با ادمین‌ها</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-5 h-5 text-mint-400 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                  <span>ارائه گزارش شفاف انتشار و بازدید</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="pt-4 border-t hairline space-y-2.5">
+              <a
+                href="#channels-catalog"
+                class="w-full inline-flex items-center justify-center gap-2 py-3.5 px-5 rounded-xl bg-mint-400 hover:bg-mint-300 text-charcoal-950 font-bold text-sm transition-all"
+              >
+                <span>مشاهده لیست و تعرفه کانال‌ها</span>
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 13.5L12 21m0 0l-7.5-7.5M12 21V3" />
+                </svg>
+              </a>
+              <a
+                data-telegram="telegramId"
+                href="https://t.me/Alireza_mehmannavaz"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full inline-flex items-center justify-center gap-2 py-2.5 px-4 rounded-xl text-xs font-semibold text-gray-300 hover:text-mint-300 hover:bg-charcoal-700/60 transition-colors"
+              >
+                <span>استعلام مستقیم در تلگرام</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- کارت ۲: تبدیل و حفظ مشتری - اینباکسینو -->
+          <article class="flex flex-col justify-between rounded-2xl bg-charcoal-800 border hairline hover:border-mint-400/30 p-7 transition-all">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-5">
+                <span class="text-xs font-bold text-gray-400">۲. تبدیل و حفظ مشتری</span>
+                <span class="px-3 py-1 rounded-full bg-forest-700/80 text-mint-300 text-xs font-semibold border border-mint-400/20">
+                  تبدیل و فروش مجدد
+                </span>
+              </div>
+
+              <h3 class="text-xl font-extrabold text-gray-100 mb-3">اینباکسینو</h3>
+              <p class="text-sm text-gray-400 leading-relaxed mb-6">
+                پلتفرم تعامل با مشتری در پیام‌رسان‌های بله، واتساپ، روبیکا و ایتا برای تبدیل گفتگوها به سفارش قطعی.
+              </p>
+
+              <ul class="space-y-3 text-sm text-gray-300 mb-8">
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-5 h-5 text-mint-400 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                  <span>ارسال پیام انبوه هوشمند در بله بر اساس جنسیت، استان و علایق رفتاری کاربران</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-5 h-5 text-mint-400 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                  <span>پاسخگویی خودکار و مدیریت متمرکز پیام‌ها</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-5 h-5 text-mint-400 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                  <span>افزایش نرخ تبدیل و بازگشت مشتریان قبلی</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="pt-4 border-t hairline">
+              <a
+                data-href="inboxinoReferralUrl"
+                href="https://inbxo.ir/hv5CF"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full inline-flex items-center justify-center gap-2 py-3.5 px-5 rounded-xl bg-forest-700 hover:bg-forest-600 text-gray-100 border border-mint-400/25 font-bold text-sm transition-all"
+              >
+                <span>ورود مستقیم به اینباکسینو</span>
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- کارت ۳: زیرساخت فروشگاهی - پرتال -->
+          <article class="flex flex-col justify-between rounded-2xl bg-charcoal-800 border border-gold-400/25 hover:border-gold-400/50 p-7 transition-all relative overflow-hidden">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-5">
+                <span class="text-xs font-bold text-gray-400">۳. زیرساخت فروشگاهی</span>
+                <span data-config="portalDiscountText" class="px-3 py-1 rounded-full bg-gold-400/15 text-gold-400 text-xs font-bold border border-gold-400/30">
+                  ۵٪ تخفیف اختصاصی
+                </span>
+              </div>
+
+              <h3 class="text-xl font-extrabold text-gray-100 mb-3">فروشگاه‌ساز پرتال</h3>
+              <p class="text-sm text-gray-400 leading-relaxed mb-6">
+                راهکار سریع برای مهاجرت از سایت‌های کند و پرهزینه یا ساخت لندینگ‌های فروش بدون درگیری فنی.
+              </p>
+
+              <ul class="space-y-3 text-sm text-gray-300 mb-5">
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-5 h-5 text-gold-400 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                  <span>بدون دغدغه هاست، آپدیت و خطاهای فنی</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-5 h-5 text-gold-400 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                  <span>سرعت بارگذاری بالا و آماده فروش فوری</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <svg class="w-5 h-5 text-gold-400 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" /></svg>
+                  <span>بهره‌مندی از ۵ درصد تخفیف اختصاصی هنگام ثبت‌نام از این صفحه</span>
+                </li>
+              </ul>
+
+              <p class="text-xs text-gold-400/90 bg-gold-400/10 border border-gold-400/20 rounded-xl p-3 mb-6 leading-relaxed">
+                تخفیف ۵ درصدی اختصاصی به صورت خودکار روی لینک ثبت‌نام همین صفحه اعمال می‌شود.
+              </p>
+            </div>
+
+            <div class="pt-4 border-t hairline">
+              <a
+                data-href="portalReferralUrl"
+                href="https://www.portal.ir/?utm_campaign=affiliate&utm_content=102751518&utm_term=promotion-5p"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full inline-flex items-center justify-center gap-2 py-3.5 px-5 rounded-xl bg-gold-400 hover:bg-gold-500 text-charcoal-950 font-bold text-sm transition-all shadow-lg shadow-gold-400/10"
+              >
+                <span>ثبت‌نام با ۵٪ تخفیف</span>
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== لیست و تعرفه کانال‌های تبلیغات گسترده استانی ==================== -->
+    <section id="channels-catalog" class="py-20 sm:py-24 border-b hairline">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- عنوان بخش -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+          <div class="max-w-2xl">
+            <span class="text-xs font-semibold text-mint-300 tracking-wide">ظرفیت تبلیغات گسترده استانی خبرفوری</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-gray-100 mt-2 mb-3">
+              لیست رسانه‌ها و تعرفه ویژه کانال‌های استانی
+            </h2>
+            <p class="text-sm sm:text-base text-gray-400 leading-relaxed">
+              پیام‌رسان و استان‌های مدنظرتان را انتخاب کنید تا جمع کل مخاطبان و تعرفه به‌صورت خودکار محاسبه شود و لیست نهایی را مستقیم برای استعلام و رزرو در تلگرام ارسال کنید.
+            </p>
+          </div>
+
+          <!-- آمار خلاصه شبکه -->
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 shrink-0">
+            <div class="px-4 py-3 rounded-2xl bg-charcoal-800 border hairline text-center">
+              <div class="text-lg sm:text-xl font-extrabold text-mint-300">۱۱۱</div>
+              <div class="text-[11px] text-gray-400 mt-0.5">کانال استانی فعال</div>
+            </div>
+            <div class="px-4 py-3 rounded-2xl bg-charcoal-800 border hairline text-center">
+              <div class="text-lg sm:text-xl font-extrabold text-mint-300">۴ پیام‌رسان</div>
+              <div class="text-[11px] text-gray-400 mt-0.5">تلگرام، روبیکا، بله، ایتا</div>
+            </div>
+            <div class="col-span-2 sm:col-span-1 px-4 py-3 rounded-2xl bg-charcoal-800 border hairline text-center">
+              <div class="text-lg sm:text-xl font-extrabold text-gold-400">از ۱۸۰ هزار</div>
+              <div class="text-[11px] text-gray-400 mt-0.5">شروع تعرفه ویژه (تومان)</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- تب‌های پیام‌رسان + جستجو و مرتب‌سازی -->
+        <div class="rounded-3xl bg-charcoal-800 border hairline overflow-hidden shadow-2xl shadow-black/30">
+          <div class="p-4 sm:p-6 border-b hairline space-y-4 bg-charcoal-950/40">
+            <!-- تب‌های انتخاب پیام‌رسان -->
+            <div class="flex flex-wrap items-center gap-2" id="platformTabs">
+              <button
+                type="button"
+                data-platform="telegram"
+                onclick="switchCatalogPlatform('telegram')"
+                class="platform-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer flex items-center gap-2 bg-forest-700 text-mint-300 border border-mint-400/30"
+              >
+                <span>تلگرام</span>
+                <span class="px-2 py-0.5 rounded-md bg-charcoal-900/70 text-[11px]">۲۸</span>
+              </button>
+              <button
+                type="button"
+                data-platform="rubika"
+                onclick="switchCatalogPlatform('rubika')"
+                class="platform-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer flex items-center gap-2 bg-charcoal-900 text-gray-300 border hairline hover:border-mint-400/30"
+              >
+                <span>روبیکا</span>
+                <span class="px-2 py-0.5 rounded-md bg-charcoal-800 text-[11px]">۲۸</span>
+              </button>
+              <button
+                type="button"
+                data-platform="bale"
+                onclick="switchCatalogPlatform('bale')"
+                class="platform-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer flex items-center gap-2 bg-charcoal-900 text-gray-300 border hairline hover:border-mint-400/30"
+              >
+                <span>بله</span>
+                <span class="px-2 py-0.5 rounded-md bg-charcoal-800 text-[11px]">۲۸</span>
+              </button>
+              <button
+                type="button"
+                data-platform="eitaa"
+                onclick="switchCatalogPlatform('eitaa')"
+                class="platform-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer flex items-center gap-2 bg-charcoal-900 text-gray-300 border hairline hover:border-mint-400/30"
+              >
+                <span>ایتا</span>
+                <span class="px-2 py-0.5 rounded-md bg-charcoal-800 text-[11px]">۲۷</span>
+              </button>
+            </div>
+
+            <!-- فیلتر جستجو، مرتب‌سازی و انتخاب همه -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+              <div class="relative flex-1">
+                <svg class="w-4 h-4 text-gray-500 absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z" />
+                </svg>
+                <input
+                  id="channelSearchInput"
+                  type="text"
+                  oninput="renderChannelsTable()"
+                  placeholder="جستجوی نام استان یا کانال (مثلاً: اصفهان، فارس، گیلان، تهران...)"
+                  class="w-full pr-10 pl-4 py-2.5 rounded-xl bg-charcoal-900 border hairline focus:border-mint-400 focus:outline-none text-xs sm:text-sm text-gray-100 placeholder-gray-500 transition-colors"
+                />
+              </div>
+
+              <div class="flex items-center gap-2.5">
+                <select
+                  id="channelSortSelect"
+                  onchange="renderChannelsTable()"
+                  class="flex-1 sm:flex-none px-3.5 py-2.5 rounded-xl bg-charcoal-900 border hairline focus:border-mint-400 focus:outline-none text-xs sm:text-sm text-gray-200"
+                >
+                  <option value="default">مرتب‌سازی: ردیف اصلی</option>
+                  <option value="price_asc">کمترین تعرفه</option>
+                  <option value="price_desc">بیشترین تعرفه</option>
+                  <option value="members_desc">بیشترین مخاطب</option>
+                </select>
+
+                <button
+                  type="button"
+                  onclick="toggleSelectAllVisible()"
+                  id="selectAllVisibleBtn"
+                  class="px-3.5 py-2.5 rounded-xl bg-charcoal-900 hover:bg-forest-800 border hairline text-xs font-semibold text-gray-200 hover:text-mint-300 transition-colors whitespace-nowrap cursor-pointer"
+                >
+                  انتخاب همه این تب
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- نوار سبد انتخاب کانال‌ها (زمانی که حداقل یک کانال انتخاب شده باشد) -->
+          <div id="selectedChannelsBar" class="hidden px-4 sm:px-6 py-4 bg-forest-900/90 border-b border-mint-400/25 animate-fade-slide">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+              <div class="flex flex-wrap items-center gap-4 text-xs sm:text-sm">
+                <div class="flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full bg-mint-400"></span>
+                  <span class="text-gray-300">کانال‌های انتخابی:</span>
+                  <strong id="selectedCount" class="text-mint-300 font-extrabold">۰</strong>
+                </div>
+                <div class="h-4 w-px bg-white/15 hidden sm:block"></div>
+                <div>
+                  <span class="text-gray-300">مجموع مخاطبین:</span>
+                  <strong id="selectedMembersTotal" class="text-gray-100 font-bold mr-1">۰</strong>
+                </div>
+                <div class="h-4 w-px bg-white/15 hidden sm:block"></div>
+                <div>
+                  <span class="text-gray-300">جمع تعرفه ویژه:</span>
+                  <strong id="selectedPriceTotal" class="text-gold-400 font-extrabold mr-1">۰ تومان</strong>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-2.5">
+                <button
+                  type="button"
+                  onclick="clearSelectedChannels()"
+                  class="px-3.5 py-2 rounded-xl bg-charcoal-900/80 hover:bg-charcoal-800 border hairline text-xs text-gray-300 font-semibold cursor-pointer transition-colors"
+                >
+                  پاک کردن انتخاب‌ها
+                </button>
+                <button
+                  type="button"
+                  onclick="copySelectedChannelsInquiry()"
+                  class="px-3.5 py-2 rounded-xl bg-charcoal-900 hover:bg-charcoal-700 border hairline text-xs text-gray-100 font-bold cursor-pointer transition-colors"
+                >
+                  کپی لیست استعلام
+                </button>
+                <a
+                  id="sendSelectedTelegramBtn"
+                  href="https://t.me/Alireza_mehmannavaz"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-mint-400 hover:bg-mint-300 text-charcoal-950 text-xs font-extrabold transition-colors"
+                >
+                  <span>ارسال لیست انتخابی در تلگرام</span>
+                  <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.4">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- جدول کانال‌ها با اسکرول داخلی تمیز -->
+          <div class="overflow-x-auto max-h-[540px] overflow-y-auto custom-scroll">
+            <table class="w-full text-right border-collapse min-w-[740px]">
+              <thead class="sticky top-0 z-10 bg-forest-900 text-xs sm:text-sm text-mint-300 border-b hairline shadow-sm">
+                <tr>
+                  <th class="py-3.5 px-4 font-bold w-14 text-center">انتخاب</th>
+                  <th class="py-3.5 px-3 font-bold w-14 text-center">ردیف</th>
+                  <th class="py-3.5 px-4 font-bold">نام کانال</th>
+                  <th class="py-3.5 px-4 font-bold">لینک / تگ کانال</th>
+                  <th class="py-3.5 px-4 font-bold">مخاطبین</th>
+                  <th class="py-3.5 px-4 font-bold">تعرفه ویژه (تومان)</th>
+                  <th class="py-3.5 px-4 font-bold text-center">استعلام سریع</th>
+                </tr>
+              </thead>
+              <tbody id="channelsTableBody" class="divide-y divide-white/[0.06] text-xs sm:text-sm text-gray-300">
+                <!-- ردیف‌ها با جاوااسکریپت رندر می‌شوند -->
+              </tbody>
+            </table>
+          </div>
+
+          <!-- فوتر جدول -->
+          <div class="px-4 sm:px-6 py-3.5 bg-charcoal-950/60 border-t hairline flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-gray-400">
+            <span id="channelsTableMeta">نمایش کانال‌های فعال</span>
+            <span>امکان انتخاب همزمان کانال‌ها از چند پیام‌رسان و ارسال یکجای استعلام در تلگرام فراهم است.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== بخش جداول مقایسه تعاملی ==================== -->
+    <section id="comparison" class="py-20 sm:py-24 border-b hairline">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <span class="text-xs font-semibold text-mint-300 tracking-wide">تصمیم‌گیری بر اساس داده</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-gray-100 mt-2">
+              مقایسه شفاف پیش از تصمیم‌گیری
+            </h2>
+          </div>
+
+          <!-- تب‌های تعویض جدول -->
+          <div class="inline-flex p-1.5 rounded-2xl bg-charcoal-800 border hairline self-start">
+            <button
+              type="button"
+              id="tabBtnHub"
+              onclick="switchComparisonTab('hub')"
+              class="px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer bg-forest-700 text-mint-300 shadow"
+            >
+              مقایسه ۳ راهکار این هاب
+            </button>
+            <button
+              type="button"
+              id="tabBtnChannels"
+              onclick="switchComparisonTab('channels')"
+              class="px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer text-gray-400 hover:text-gray-200"
+            >
+              مقایسه کانال‌های تبلیغاتی
+            </button>
+          </div>
+        </div>
+
+        <!-- جدول ۱: مقایسه ۳ راهکار هاب -->
+        <div id="tableHub" class="rounded-2xl bg-charcoal-800 border hairline overflow-hidden animate-fade-slide">
+          <div class="overflow-x-auto custom-scroll">
+            <table class="w-full text-right border-collapse min-w-[720px]">
+              <thead>
+                <tr class="bg-forest-900/70 border-b hairline text-xs sm:text-sm text-mint-300">
+                  <th class="py-4 px-5 font-bold">راهکار</th>
+                  <th class="py-4 px-5 font-bold">مناسب چه دغدغه‌ای است؟</th>
+                  <th class="py-4 px-5 font-bold">بودجه شروع</th>
+                  <th class="py-4 px-5 font-bold">سرعت مشاهده نتیجه</th>
+                  <th class="py-4 px-5 font-bold">امتیاز اختصاصی از طریق ما</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-white/[0.06] text-xs sm:text-sm text-gray-300">
+                <tr class="hover:bg-white/[0.02] transition-colors">
+                  <td class="py-4 px-5 font-bold text-gray-100">تبلیغات گسترده کانالی</td>
+                  <td class="py-4 px-5">کمبود بازدید، معرفی سریع محصول و تست بازار</td>
+                  <td class="py-4 px-5"><span class="px-2.5 py-1 rounded-lg bg-forest-800 text-mint-300 font-medium">کم و اقتصادی</span></td>
+                  <td class="py-4 px-5">فوری (همان روز انتشار)</td>
+                  <td class="py-4 px-5 text-mint-300 font-medium">اجرای یکپارچه بدون درگیری با ادمین‌ها</td>
+                </tr>
+                <tr class="hover:bg-white/[0.02] transition-colors">
+                  <td class="py-4 px-5 font-bold text-gray-100">اینباکسینو</td>
+                  <td class="py-4 px-5">ریزش مشتری در پیام‌رسان‌ها و نیاز به پیام هدفمند</td>
+                  <td class="py-4 px-5"><span class="px-2.5 py-1 rounded-lg bg-charcoal-700 text-gray-200 font-medium">متناسب با حجم کار</span></td>
+                  <td class="py-4 px-5">سریع (بلافاصله پس از راه‌اندازی)</td>
+                  <td class="py-4 px-5 text-mint-300 font-medium">دسترسی مستقیم به پنل و ابزارهای هوشمند پیام‌رسان</td>
+                </tr>
+                <tr class="hover:bg-white/[0.02] transition-colors">
+                  <td class="py-4 px-5 font-bold text-gray-100">فروشگاه‌ساز پرتال</td>
+                  <td class="py-4 px-5">کندی سایت، خطاهای فنی یا هزینه نگهداری بالا</td>
+                  <td class="py-4 px-5"><span class="px-2.5 py-1 rounded-lg bg-charcoal-700 text-gray-200 font-medium">اقتصادی و شفاف</span></td>
+                  <td class="py-4 px-5">راه‌اندازی فروشگاه در چند ساعت</td>
+                  <td class="py-4 px-5 text-gold-400 font-bold">۵ درصد تخفیف اختصاصی روی لینک ثبت‌نام</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- جدول ۲: مقایسه کانال‌های تبلیغاتی -->
+        <div id="tableChannels" class="hidden rounded-2xl bg-charcoal-800 border hairline overflow-hidden animate-fade-slide">
+          <div class="overflow-x-auto custom-scroll">
+            <table class="w-full text-right border-collapse min-w-[720px]">
+              <thead>
+                <tr class="bg-forest-900/70 border-b hairline text-xs sm:text-sm text-mint-300">
+                  <th class="py-4 px-5 font-bold">کانال تبلیغاتی</th>
+                  <th class="py-4 px-5 font-bold">هزینه ورود</th>
+                  <th class="py-4 px-5 font-bold">دقت هدف‌گیری</th>
+                  <th class="py-4 px-5 font-bold">سرعت بازگشت نتیجه</th>
+                  <th class="py-4 px-5 font-bold">بهترین کاربرد</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-white/[0.06] text-xs sm:text-sm text-gray-300">
+                <tr class="hover:bg-white/[0.02] transition-colors">
+                  <td class="py-4 px-5 font-bold text-gray-100">تبلیغات گسترده کانالی</td>
+                  <td class="py-4 px-5"><span class="px-2.5 py-1 rounded-lg bg-forest-800 text-mint-300 font-medium">بسیار اقتصادی</span></td>
+                  <td class="py-4 px-5">متوسط تا خوب (بر اساس موضوع کانال)</td>
+                  <td class="py-4 px-5">بسیار سریع</td>
+                  <td class="py-4 px-5">آگاهی از برند، معرفی تخفیف‌ها و جذب ترافیک اولیه</td>
+                </tr>
+                <tr class="hover:bg-white/[0.02] transition-colors">
+                  <td class="py-4 px-5 font-bold text-gray-100">پیام انبوه هوشمند در بله (اینباکسینو)</td>
+                  <td class="py-4 px-5"><span class="px-2.5 py-1 rounded-lg bg-forest-800 text-mint-300 font-medium">متوسط و قابل کنترل</span></td>
+                  <td class="py-4 px-5 text-mint-300 font-medium">بسیار بالا (جنسیت، استان، علایق رفتاری)</td>
+                  <td class="py-4 px-5">سریع و مستقیم در صفحه چت</td>
+                  <td class="py-4 px-5">فروش مستقیم به مخاطب دقیق و بازگشت مشتری</td>
+                </tr>
+                <tr class="hover:bg-white/[0.02] transition-colors">
+                  <td class="py-4 px-5 font-bold text-gray-100">تبلیغات کلیکی و بنری</td>
+                  <td class="py-4 px-5"><span class="px-2.5 py-1 rounded-lg bg-charcoal-700 text-gray-200 font-medium">متوسط تا بالا</span></td>
+                  <td class="py-4 px-5">خوب (بر اساس محتوای سایت میزبان)</td>
+                  <td class="py-4 px-5">تدریجی و نیازمند بهینه‌سازی</td>
+                  <td class="py-4 px-5">کمپین‌های بلندمدت و بازاریابی مجدد بازدیدکنندگان</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== بخش ثبت سفارش و مشاوره مستقیم ==================== -->
+    <section id="order-section" class="py-20 sm:py-24 border-b hairline bg-charcoal-950/40">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-3xl bg-charcoal-800 border hairline p-6 sm:p-10 shadow-2xl shadow-black/30">
+          <div class="text-center max-w-xl mx-auto mb-9">
+            <span class="text-xs font-semibold text-mint-300 tracking-wide">شروع سریع و بدون پیچیدگی</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-gray-100 mt-2 mb-3">
+              فرم استعلام سریع تبلیغات گسترده کانالی
+            </h2>
+            <p class="text-sm text-gray-400">
+              مشخصات فروشگاه و محدوده مدنظرتان را وارد کنید تا متن آماده استعلام تبلیغات گسترده ساخته شود و مستقیم در تلگرام ارسال کنید.
+            </p>
+          </div>
+
+          <!-- فرم اصلی داخل صفحه -->
+          <form id="inlineOrderForm" novalidate class="space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-xs font-semibold text-gray-300 mb-2">نام و نام خانوادگی <span class="text-mint-400">*</span></label>
+                <input
+                  type="text"
+                  name="fullName"
+                  required
+                  placeholder="مثلاً: علی محمدی"
+                  class="w-full px-4 py-3 rounded-xl bg-charcoal-900 border hairline focus:border-mint-400 focus:outline-none text-sm text-gray-100 placeholder-gray-500 transition-colors"
+                />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-gray-300 mb-2">نام یا آدرس سایت فروشگاه <span class="text-mint-400">*</span></label>
+                <input
+                  type="text"
+                  name="storeName"
+                  required
+                  placeholder="مثلاً: فروشگاه پوشاک آریا یا site.ir"
+                  class="w-full px-4 py-3 rounded-xl bg-charcoal-900 border hairline focus:border-mint-400 focus:outline-none text-sm text-gray-100 placeholder-gray-500 transition-colors"
+                />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-xs font-semibold text-gray-300 mb-2">شماره تماس یا آیدی تلگرام <span class="text-mint-400">*</span></label>
+                <input
+                  type="text"
+                  name="contact"
+                  required
+                  placeholder="۰۹۱۲۰۰۰۰۰۰۰ یا آیدی تلگرام"
+                  class="w-full px-4 py-3 rounded-xl bg-charcoal-900 border hairline focus:border-mint-400 focus:outline-none text-sm text-gray-100 placeholder-gray-500 transition-colors"
+                />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold text-gray-300 mb-2">استان یا کانال مدنظر (اختیاری)</label>
+                <input
+                  type="text"
+                  name="targetArea"
+                  placeholder="مثلاً: تهران، اصفهان یا سراسری"
+                  class="w-full px-4 py-3 rounded-xl bg-charcoal-900 border hairline focus:border-mint-400 focus:outline-none text-sm text-gray-100 placeholder-gray-500 transition-colors"
+                />
+              </div>
+            </div>
+
+            <!-- بودجه تقریبی تبلیغات گسترده -->
+            <div class="budget-wrapper">
+              <label class="block text-xs font-semibold text-gray-300 mb-2.5">بودجه تقریبی تبلیغات</label>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <label class="cursor-pointer">
+                  <input type="radio" name="budget" value="زیر ۳ میلیون تومان" checked class="peer sr-only" />
+                  <div class="px-4 py-3 rounded-xl bg-charcoal-900 border hairline peer-checked:border-mint-400 peer-checked:bg-forest-800/60 peer-checked:text-mint-300 text-xs sm:text-sm text-center text-gray-300 font-medium transition-all">
+                    زیر ۳ میلیون تومان
+                  </div>
+                </label>
+                <label class="cursor-pointer">
+                  <input type="radio" name="budget" value="۳ تا ۱۰ میلیون تومان" class="peer sr-only" />
+                  <div class="px-4 py-3 rounded-xl bg-charcoal-900 border hairline peer-checked:border-mint-400 peer-checked:bg-forest-800/60 peer-checked:text-mint-300 text-xs sm:text-sm text-center text-gray-300 font-medium transition-all">
+                    ۳ تا ۱۰ میلیون تومان
+                  </div>
+                </label>
+                <label class="cursor-pointer">
+                  <input type="radio" name="budget" value="بالای ۱۰ میلیون تومان" class="peer sr-only" />
+                  <div class="px-4 py-3 rounded-xl bg-charcoal-900 border hairline peer-checked:border-mint-400 peer-checked:bg-forest-800/60 peer-checked:text-mint-300 text-xs sm:text-sm text-center text-gray-300 font-medium transition-all">
+                    بالای ۱۰ میلیون تومان
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-gray-300 mb-2">توضیحات کوتاه (اختیاری)</label>
+              <textarea
+                name="notes"
+                rows="3"
+                placeholder="حوزه فعالیت فروشگاه، هدف کمپین یا زمان پیشنهادی انتشار..."
+                class="w-full px-4 py-3 rounded-xl bg-charcoal-900 border hairline focus:border-mint-400 focus:outline-none text-sm text-gray-100 placeholder-gray-500 transition-colors resize-none"
+              ></textarea>
+            </div>
+
+            <!-- پیام خطای اعتبارسنجی -->
+            <div class="form-error hidden p-3.5 rounded-xl bg-red-500/10 border border-red-500/30 text-red-300 text-xs font-medium"></div>
+
+            <button
+              type="submit"
+              class="w-full py-4 px-6 rounded-xl bg-mint-400 hover:bg-mint-300 text-charcoal-950 font-bold text-sm sm:text-base transition-all shadow-lg shadow-mint-400/15 cursor-pointer"
+            >
+              آماده‌سازی متن استعلام برای تلگرام
+            </button>
+          </form>
+
+          <!-- کارت تایید و خلاصه سفارش -->
+          <div id="inlineOrderResult" class="hidden mt-6 animate-fade-slide"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== بخش سوالات متداول ==================== -->
+    <section id="faq" class="py-20 sm:py-24">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <span class="text-xs font-semibold text-mint-300 tracking-wide">پاسخ به پرسش‌های رایج</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-gray-100 mt-2">
+            سوالات متداول
+          </h2>
+        </div>
+
+        <div class="space-y-3.5" id="faqList">
+          <!-- سوال ۱ -->
+          <div class="faq-item rounded-2xl bg-charcoal-800 border hairline overflow-hidden">
+            <button
+              type="button"
+              onclick="toggleFaq(this)"
+              class="w-full flex items-center justify-between gap-4 p-5 text-right text-sm sm:text-base font-bold text-gray-100 hover:text-mint-300 transition-colors cursor-pointer"
+            >
+              <span>چرا باید از طریق این هاب ثبت‌نام یا سفارش ثبت کنم؟</span>
+              <svg class="faq-icon w-5 h-5 text-gray-400 shrink-0 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="faq-content hidden px-5 pb-5 text-xs sm:text-sm text-gray-400 leading-relaxed border-t hairline pt-4">
+              از طریق این صفحه روی فروشگاه‌ساز پرتال ۵ درصد تخفیف اختصاصی دریافت می‌کنید، به صورت مستقیم وارد پنل اینباکسینو می‌شوید و برای تبلیغات گسترده کانالی می‌توانید سریع و یکپارچه در تلگرام استعلام بگیرید.
+            </div>
+          </div>
+
+          <!-- سوال ۲ -->
+          <div class="faq-item rounded-2xl bg-charcoal-800 border hairline overflow-hidden">
+            <button
+              type="button"
+              onclick="toggleFaq(this)"
+              class="w-full flex items-center justify-between gap-4 p-5 text-right text-sm sm:text-base font-bold text-gray-100 hover:text-mint-300 transition-colors cursor-pointer"
+            >
+              <span>الان سایت فروشگاهی دارم؛ آیا پرتال باز هم به کارم می‌آید؟</span>
+              <svg class="faq-icon w-5 h-5 text-gray-400 shrink-0 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="faq-content hidden px-5 pb-5 text-xs sm:text-sm text-gray-400 leading-relaxed border-t hairline pt-4">
+              بسیاری از فروشگاه‌های فعال به دو دلیل سراغ پرتال می‌آیند: یا از کندی، خطاهای مداوم و هزینه نگهداری فنی سایت فعلی خسته شده‌اند و می‌خواهند بدون دردسر مهاجرت کنند، یا برای کمپین‌های تبلیغاتی خود به یک صفحه فروش سریع و پایدار نیاز دارند که زیر فشار ترافیک از کار نیفتد.
+            </div>
+          </div>
+
+          <!-- سوال ۳ -->
+          <div class="faq-item rounded-2xl bg-charcoal-800 border hairline overflow-hidden">
+            <button
+              type="button"
+              onclick="toggleFaq(this)"
+              class="w-full flex items-center justify-between gap-4 p-5 text-right text-sm sm:text-base font-bold text-gray-100 hover:text-mint-300 transition-colors cursor-pointer"
+            >
+              <span>حداقل بودجه برای شروع تبلیغات گسترده کانالی چقدر است؟</span>
+              <svg class="faq-icon w-5 h-5 text-gray-400 shrink-0 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="faq-content hidden px-5 pb-5 text-xs sm:text-sm text-gray-400 leading-relaxed border-t hairline pt-4">
+              مزیت اصلی تبلیغات گسترده کانالی انعطاف بالای آن است. می‌توانید با بودجه‌های اقتصادی زیر ۳ میلیون تومان یک کمپین آزمایشی اجرا کنید، بازخورد مخاطبان را بسنجید و سپس در صورت رضایت، بودجه را روی پربازده‌ترین کانال‌ها متمرکز کنید.
+            </div>
+          </div>
+
+          <!-- سوال ۴ -->
+          <div class="faq-item rounded-2xl bg-charcoal-800 border hairline overflow-hidden">
+            <button
+              type="button"
+              onclick="toggleFaq(this)"
+              class="w-full flex items-center justify-between gap-4 p-5 text-right text-sm sm:text-base font-bold text-gray-100 hover:text-mint-300 transition-colors cursor-pointer"
+            >
+              <span>روند اجرای کمپین پس از ثبت سفارش چگونه است؟</span>
+              <svg class="faq-icon w-5 h-5 text-gray-400 shrink-0 transition-transform duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div class="faq-content hidden px-5 pb-5 text-xs sm:text-sm text-gray-400 leading-relaxed border-t hairline pt-4">
+              پس از ثبت سفارش، لیست کانال‌های پیشنهادی متناسب با صنف شما و متن تبلیغ نهایی با شما هماهنگ می‌شود. پس از تایید، انتشار در زمان مشخص انجام شده و گزارش کامل لینک‌های انتشار و آمار بازدید برای شما ارسال می‌گردد.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== فوتر مینیمال ==================== -->
+  <footer class="border-t hairline bg-charcoal-950 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 items-start pb-10 border-b hairline">
+        <div>
+          <div class="flex items-center gap-2.5 mb-3">
+            <div class="w-8 h-8 rounded-lg bg-forest-800 border border-mint-400/20 flex items-center justify-center">
+              <svg class="w-4 h-4 text-mint-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 17l6-6 4 4 8-8" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 7h6v6" />
+              </svg>
+            </div>
+            <span data-config="brandName" class="text-base font-bold text-gray-100">هاب رشد فروش</span>
+          </div>
+          <p class="text-xs sm:text-sm text-gray-400 leading-relaxed max-w-sm">
+            مرجع تخصصی انتخاب و اجرای راهکارهای تبلیغاتی، تعامل با مشتری و زیرساخت فروشگاهی برای کسب‌وکارهای آنلاین.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="text-sm font-bold text-gray-200 mb-3">دسترسی سریع</h4>
+          <ul class="space-y-2 text-xs sm:text-sm text-gray-400">
+            <li><a href="#smart-selector" class="hover:text-mint-300 transition-colors">انتخاب هوشمند راهکار</a></li>
+            <li><a href="#services" class="hover:text-mint-300 transition-colors">سرویس‌های هاب</a></li>
+            <li><a href="#channels-catalog" class="hover:text-mint-300 transition-colors">لیست و تعرفه کانال‌ها</a></li>
+            <li><a href="#comparison" class="hover:text-mint-300 transition-colors">جدول مقایسه شفاف</a></li>
+            <li><a href="#order-section" class="hover:text-mint-300 transition-colors">استعلام تبلیغات گسترده</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-sm font-bold text-gray-200 mb-3">ارتباط مستقیم و استعلام</h4>
+          <div class="space-y-3 text-xs sm:text-sm text-gray-400">
+            <p class="leading-relaxed">
+              برای استعلام تعرفه و رزرو تبلیغات گسترده کانالی، مستقیماً در تلگرام پیام دهید:
+            </p>
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <a
+                data-telegram="telegramId"
+                href="https://t.me/Alireza_mehmannavaz"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-mint-400 hover:bg-mint-300 text-charcoal-950 text-xs font-bold transition-colors"
+              >
+                <span>استعلام در تلگرام</span>
+                <span dir="ltr">@Alireza_mehmannavaz</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ستون نماد اعتماد الکترونیکی (اینماد) -->
+        <div class="flex flex-col items-start lg:items-center">
+          <h4 class="text-sm font-bold text-gray-200 mb-3">نماد اعتماد الکترونیکی</h4>
+          <div class="inline-flex items-center justify-center p-2.5 rounded-2xl bg-white/95 border border-white/10 shadow-lg shadow-black/25 hover:scale-[1.02] transition-transform">
+            <a referrerpolicy='origin' target='_blank' href='https://trustseal.enamad.ir/?id=8755729&Code=uuvem0lvU6bQmlsjwB0Odo9bSbBxasxZ'><img referrerpolicy='origin' src='https://trustseal.enamad.ir/logo.aspx?id=8755729&Code=uuvem0lvU6bQmlsjwB0Odo9bSbBxasxZ' alt='' style='cursor:pointer' code='uuvem0lvU6bQmlsjwB0Odo9bSbBxasxZ'></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-gray-500">
+        <p>© تمامی حقوق برای <span data-config="brandName">هاب رشد فروش</span> محفوظ است.</p>
+        <p>طراحی‌شده برای رشد هدفمند فروشگاه‌های اینترنتی</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== مودال ثبت سفارش سریع ==================== -->
+  <div id="orderModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-sm">
+    <div class="relative w-full max-w-xl max-h-[90vh] overflow-y-auto custom-scroll rounded-3xl bg-charcoal-800 border hairline p-6 sm:p-8 shadow-2xl animate-fade-slide">
+      <div class="flex items-center justify-between gap-4 mb-6">
+        <div>
+          <h3 class="text-lg sm:text-xl font-extrabold text-gray-100">استعلام سریع تبلیغات گسترده</h3>
+          <p class="text-xs text-gray-400 mt-1">اطلاعات زیر را تکمیل کنید تا متن استعلام برای ارسال در تلگرام آماده شود.</p>
+        </div>
+        <button
+          type="button"
+          onclick="closeOrderModal()"
+          aria-label="بستن پنجره"
+          class="p-2 rounded-xl bg-charcoal-900 border hairline text-gray-400 hover:text-gray-100 cursor-pointer"
+        >
+          <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <form id="modalOrderForm" novalidate class="space-y-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-semibold text-gray-300 mb-1.5">نام و نام خانوادگی <span class="text-mint-400">*</span></label>
+            <input type="text" name="fullName" required placeholder="نام شما" class="w-full px-3.5 py-2.5 rounded-xl bg-charcoal-900 border hairline focus:border-mint-400 focus:outline-none text-sm text-gray-100 placeholder-gray-500" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-gray-300 mb-1.5">نام یا آدرس فروشگاه <span class="text-mint-400">*</span></label>
+            <input type="text" name="storeName" required placeholder="نام فروشگاه یا سایت" class="w-full px-3.5 py-2.5 rounded-xl bg-charcoal-900 border hairline focus:border-mint-400 focus:outline-none text-sm text-gray-100 placeholder-gray-500" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-semibold text-gray-300 mb-1.5">شماره تماس یا آیدی تلگرام <span class="text-mint-400">*</span></label>
+            <input type="text" name="contact" required placeholder="۰۹۱۲۰۰۰۰۰۰۰" class="w-full px-3.5 py-2.5 rounded-xl bg-charcoal-900 border hairline focus:border-mint-400 focus:outline-none text-sm text-gray-100 placeholder-gray-500" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-gray-300 mb-1.5">استان یا کانال مدنظر (اختیاری)</label>
+            <input type="text" name="targetArea" placeholder="مثلاً: تهران، اصفهان یا سراسری" class="w-full px-3.5 py-2.5 rounded-xl bg-charcoal-900 border hairline focus:border-mint-400 focus:outline-none text-sm text-gray-100 placeholder-gray-500" />
+          </div>
+        </div>
+
+        <div class="budget-wrapper">
+          <label class="block text-xs font-semibold text-gray-300 mb-2">بودجه تقریبی تبلیغات</label>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+            <label class="cursor-pointer">
+              <input type="radio" name="budget" value="زیر ۳ میلیون تومان" checked class="peer sr-only" />
+              <div class="px-3 py-2.5 rounded-xl bg-charcoal-900 border hairline peer-checked:border-mint-400 peer-checked:bg-forest-800/60 peer-checked:text-mint-300 text-xs text-center text-gray-300 font-medium">زیر ۳ میلیون</div>
+            </label>
+            <label class="cursor-pointer">
+              <input type="radio" name="budget" value="۳ تا ۱۰ میلیون تومان" class="peer sr-only" />
+              <div class="px-3 py-2.5 rounded-xl bg-charcoal-900 border hairline peer-checked:border-mint-400 peer-checked:bg-forest-800/60 peer-checked:text-mint-300 text-xs text-center text-gray-300 font-medium">۳ تا ۱۰ میلیون</div>
+            </label>
+            <label class="cursor-pointer">
+              <input type="radio" name="budget" value="بالای ۱۰ میلیون تومان" class="peer sr-only" />
+              <div class="px-3 py-2.5 rounded-xl bg-charcoal-900 border hairline peer-checked:border-mint-400 peer-checked:bg-forest-800/60 peer-checked:text-mint-300 text-xs text-center text-gray-300 font-medium">بالای ۱۰ میلیون</div>
+            </label>
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-semibold text-gray-300 mb-1.5">توضیحات کوتاه (اختیاری)</label>
+          <textarea name="notes" rows="2" placeholder="صنف فروشگاه یا هدف شما..." class="w-full px-3.5 py-2.5 rounded-xl bg-charcoal-900 border hairline focus:border-mint-400 focus:outline-none text-sm text-gray-100 placeholder-gray-500 resize-none"></textarea>
+        </div>
+
+        <div class="form-error hidden p-3 rounded-xl bg-red-500/10 border border-red-500/30 text-red-300 text-xs font-medium"></div>
+
+        <button type="submit" class="w-full py-3.5 px-5 rounded-xl bg-mint-400 hover:bg-mint-300 text-charcoal-950 font-bold text-sm transition-all cursor-pointer">
+          آماده‌سازی متن استعلام برای تلگرام
+        </button>
+      </form>
+
+      <div id="modalOrderResult" class="hidden mt-4 animate-fade-slide"></div>
+    </div>
+  </div>
+
+  <!-- ==================== اعلان کپی (Toast) ==================== -->
+  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden items-center gap-2 px-5 py-3 rounded-xl bg-forest-700 border border-mint-400/40 text-gray-100 text-xs sm:text-sm font-semibold shadow-2xl">
+    <svg class="w-4 h-4 text-mint-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+    </svg>
+    <span id="toastMessage">خلاصه سفارش با موفقیت کپی شد</span>
+  </div>
+
+  <!-- ==================== اسکریپت تنظیمات و تعاملات ==================== -->
+  <script>
+    /**
+     * تنظیمات متمرکز هاب رشد فروش
+     * تمام لینک‌های رفرال، اطلاعات تماس و نام برند را فقط از همین بخش ویرایش کنید.
+     */
+    const HUB_CONFIG = {
+      brandName: "هاب رشد فروش",
+      portalReferralUrl: "https://www.portal.ir/?utm_campaign=affiliate&utm_content=102751518&utm_term=promotion-5p",
+      inboxinoReferralUrl: "https://inbxo.ir/hv5CF",
+      telegramId: "Alireza_mehmannavaz", // بدون @ وارد شود
+      telegramUrl: "https://t.me/Alireza_mehmannavaz",
+      portalDiscountText: "۵٪ تخفیف اختصاصی"
+    };
+
+    // ==================== داده‌های کامل کانال‌های استانی خبرفوری ====================
+    const PLATFORM_META = {
+      telegram: { label: "تلگرام", badgeClass: "text-sky-300 bg-sky-500/10 border-sky-400/25" },
+      rubika: { label: "روبیکا", badgeClass: "text-emerald-300 bg-emerald-500/10 border-emerald-400/25" },
+      bale: { label: "بله", badgeClass: "text-teal-300 bg-teal-500/10 border-teal-400/25" },
+      eitaa: { label: "ایتا", badgeClass: "text-amber-300 bg-amber-500/10 border-amber-400/25" }
+    };
+
+    const CHANNELS_CATALOG = {
+      telegram: [
+        { row: 1, name: "اخبار اصفهان", url: "https://t.me/akhbareisfahan", members: 43901, price: 630000 },
+        { row: 2, name: "اخبار سیستان و بلوچستان", url: "https://t.me/Akhbar_sob", members: 18708, price: 330000 },
+        { row: 3, name: "اخبار کرمانشاه", url: "https://t.me/akhbare_kermanshah", members: 14977, price: 230000 },
+        { row: 4, name: "اخبار آذربایجان شرقی", url: "https://t.me/Azarbaijan_sharghi", members: 29117, price: 530000 },
+        { row: 5, name: "اخبار فارس", url: "https://t.me/Akhbarfars", members: 13399, price: 430000 },
+        { row: 6, name: "اخبار یزد", url: "https://t.me/Akhbar_yazd", members: 10720, price: 230000 },
+        { row: 7, name: "اخبار هرمزگان", url: "https://t.me/akhbare_hormozgan", members: 15306, price: 230000 },
+        { row: 8, name: "اخبار سمنان", url: "https://t.me/akhbar_semnan", members: 9509, price: 180000 },
+        { row: 9, name: "خوزستان", url: "https://t.me/akhbar_Khozestan", members: 23935, price: 430000 },
+        { row: 10, name: "گیلان", url: "https://t.me/akhbaregilan", members: 18302, price: 380000 },
+        { row: 11, name: "مازندران", url: "https://t.me/akhbarmazandaran", members: 18426, price: 430000 },
+        { row: 12, name: "اخبار گلستان", url: "https://t.me/Akhbaregolestan", members: 12577, price: 230000 },
+        { row: 13, name: "اخبار ایلام", url: "https://t.me/akhbarilam", members: 6351, price: 180000 },
+        { row: 14, name: "اخبار همدان", url: "https://t.me/Akhbarehamedan", members: 11462, price: 180000 },
+        { row: 15, name: "اخبار لرستان", url: "https://t.me/akhbarlorestan", members: 8825, price: 180000 },
+        { row: 16, name: "اخبار کردستان", url: "https://t.me/akhbarkordestan", members: 8369, price: 180000 },
+        { row: 17, name: "اخبار مرکزی", url: "https://t.me/akhbar_markazi", members: 7878, price: 180000 },
+        { row: 18, name: "اخبار آذربایجان غربی", url: "https://t.me/azarbaijan_gharbi", members: 11333, price: 230000 },
+        { row: 19, name: "اخبار خراسان شمالی", url: "https://t.me/akhbarkhorasanshomali", members: 8380, price: 180000 },
+        { row: 20, name: "اخبار کرمان", url: "https://t.me/kerman_news", members: 20500, price: 430000 },
+        { row: 21, name: "اخبار چهارمحال بختیاری", url: "https://t.me/akhbarchaharmahalvabakhtiari", members: 7970, price: 180000 },
+        { row: 22, name: "اخبار خراسان جنوبی", url: "https://t.me/akhbarkhorasanjonubi", members: 12057, price: 230000 },
+        { row: 23, name: "اخبار قم", url: "https://t.me/Akhbareghom", members: 8863, price: 230000 },
+        { row: 24, name: "اخبار قزوین", url: "https://t.me/Akhbarghazvin", members: 9599, price: 230000 },
+        { row: 25, name: "اخبار اردبیل", url: "https://t.me/Akhbarardebill", members: 8926, price: 210000 },
+        { row: 26, name: "اخبار زنجان", url: "https://t.me/Akhbarzanjan", members: 11104, price: 180000 },
+        { row: 27, name: "اخبار بوشهر", url: "https://t.me/Akhbarboushehr", members: 8792, price: 180000 },
+        { row: 28, name: "اخبار کهگیلویه و بویر احمد", url: "https://t.me/akhbar_Kohgiluyevaboyerahmad", members: 5415, price: 180000 }
+      ],
+      rubika: [
+        { row: 1, name: "اخبار اصفهان", url: "https://rubika.ir/akhbareisfahan", members: 604010, price: 2000000 },
+        { row: 2, name: "اخبار سیستان و بلوچستان", url: "https://rubika.ir/akhbar_sob", members: 250501, price: 1200000 },
+        { row: 3, name: "تهران فوری", url: "https://rubika.ir/TehranFourio", members: 638172, price: 1000000 },
+        { row: 4, name: "اخبار کرمانشاه", url: "https://rubika.ir/akhbare_kermanshah", members: 286791, price: 1000000 },
+        { row: 5, name: "اخبار آذربایجان شرقی", url: "https://rubika.ir/azarbaijan_sharghi", members: 382214, price: 1500000 },
+        { row: 6, name: "اخبار فارس", url: "https://rubika.ir/akhbarfars", members: 224397, price: 1000000 },
+        { row: 7, name: "اخبار یزد", url: "https://rubika.ir/Akhbar_yazd", members: 196950, price: 800000 },
+        { row: 8, name: "اخبار هرمزگان", url: "https://rubika.ir/akhbare_hormozgan", members: 244653, price: 1000000 },
+        { row: 9, name: "اخبار سمنان", url: "https://rubika.ir/akhbar_semnan", members: 184037, price: 800000 },
+        { row: 10, name: "خوزستان", url: "https://rubika.ir/akhbar_Khozestan", members: 184037, price: 1200000 },
+        { row: 11, name: "گیلان", url: "https://rubika.ir/akhbaregilan", members: 184037, price: 800000 },
+        { row: 12, name: "مازندران", url: "https://rubika.ir/akhbarmazandaran", members: 184037, price: 800000 },
+        { row: 13, name: "اخبار گلستان", url: "https://rubika.ir/Akhbaregolestan", members: 252647, price: 1000000 },
+        { row: 14, name: "اخبار ایلام", url: "https://rubika.ir/akhbarilam", members: 185641, price: 800000 },
+        { row: 15, name: "اخبار همدان", url: "https://rubika.ir/Akhbarehamedan", members: 218045, price: 800000 },
+        { row: 16, name: "اخبار لرستان", url: "https://rubika.ir/akhbarlorestan", members: 221323, price: 800000 },
+        { row: 17, name: "اخبار کردستان", url: "https://rubika.ir/akhbarkordestan", members: 181486, price: 800000 },
+        { row: 18, name: "اخبار مرکزی", url: "https://rubika.ir/akhbar_markazi", members: 189887, price: 800000 },
+        { row: 19, name: "اخبار آذربایجان غربی", url: "https://rubika.ir/azarbaijan_gharbi", members: 267680, price: 1200000 },
+        { row: 20, name: "اخبار خراسان شمالی", url: "https://rubika.ir/Akhbarkhorasanshomali", members: 200447, price: 800000 },
+        { row: 21, name: "اخبار کرمان", url: "https://rubika.ir/kerman_news", members: 232808, price: 1200000 },
+        { row: 22, name: "اخبار چهارمحال بختیاری", url: "https://rubika.ir/akhbarchaharmahalvabakhtiari", members: 174105, price: 800000 },
+        { row: 23, name: "اخبار خراسان جنوبی", url: "https://rubika.ir/Akhbarkhorasanjonubi", members: 206742, price: 800000 },
+        { row: 24, name: "اخبار قم", url: "https://rubika.ir/akhbareghom", members: 214097, price: 800000 },
+        { row: 25, name: "اخبار قزوین", url: "https://rubika.ir/Akhbarghazvin", members: 243977, price: 1000000 },
+        { row: 26, name: "اخبار اردبیل", url: "https://rubika.ir/akhbarardebill", members: 209350, price: 800000 },
+        { row: 27, name: "اخبار زنجان", url: "https://rubika.ir/akhbarzanjan", members: 225909, price: 1000000 },
+        { row: 28, name: "اخبار بوشهر", url: "https://rubika.ir/Akhbarboushehr", members: 212823, price: 800000 }
+      ],
+      bale: [
+        { row: 1, name: "اخبار اصفهان", url: "https://ble.ir/akhbareisfahan", members: 97767, price: 1800000 },
+        { row: 2, name: "اخبار سیستان و بلوچستان", url: "https://ble.ir/akhbar_sob", members: 31525, price: 900000 },
+        { row: 3, name: "اخبار کرمانشاه", url: "https://ble.ir/akhbare_kermanshah", members: 33843, price: 900000 },
+        { row: 4, name: "اخبار آذربایجان شرقی", url: "https://ble.ir/azarbaijan_sharghi", members: 65824, price: 1500000 },
+        { row: 5, name: "اخبار فارس", url: "https://ble.ir/akhbarfars", members: 75130, price: 2000000 },
+        { row: 6, name: "اخبار یزد", url: "https://ble.ir/akhbar_yazd", members: 20718, price: 900000 },
+        { row: 7, name: "اخبار هرمزگان", url: "https://ble.ir/akhbare_hormozgan", members: 36948, price: 1000000 },
+        { row: 8, name: "اخبار سمنان", url: "https://ble.ir/akhbar_semnan", members: 11697, price: 400000 },
+        { row: 9, name: "خوزستان", url: "https://ble.ir/akhbar_Khozestan", members: 11697, price: 1500000 },
+        { row: 10, name: "گیلان", url: "https://ble.ir/akhbaregilan", members: 11697, price: 1600000 },
+        { row: 11, name: "مازندران", url: "https://ble.ir/akhbarmazandaran", members: 11697, price: 1800000 },
+        { row: 12, name: "اخبار گلستان", url: "https://ble.ir/akhbaregolestan", members: 27058, price: 900000 },
+        { row: 13, name: "اخبار ایلام", url: "https://ble.ir/akhbarilam", members: 16426, price: 600000 },
+        { row: 14, name: "اخبار همدان", url: "https://ble.ir/akhbarehamedan", members: 22899, price: 700000 },
+        { row: 15, name: "اخبار لرستان", url: "https://ble.ir/akhbarlorestan", members: 27465, price: 700000 },
+        { row: 16, name: "اخبار کردستان", url: "https://ble.ir/akhbarkordestan", members: 16800, price: 500000 },
+        { row: 17, name: "اخبار مرکزی", url: "https://ble.ir/akhbar_markazi", members: 20823, price: 400000 },
+        { row: 18, name: "اخبار آذربایجان غربی", url: "https://ble.ir/azarbaijan_gharbi", members: 34456, price: 800000 },
+        { row: 19, name: "اخبار خراسان شمالی", url: "https://ble.ir/akhbarkhorasanshomali", members: 12778, price: 400000 },
+        { row: 20, name: "اخبار کرمان", url: "https://ble.ir/kerman_news", members: 31614, price: 700000 },
+        { row: 21, name: "اخبار چهارمحال بختیاری", url: "https://ble.ir/akhbarchaharmahalvabakhtiari", members: 11147, price: 400000 },
+        { row: 22, name: "اخبار خراسان جنوبی", url: "https://ble.ir/akhbarkhorasanjonubi", members: 12704, price: 400000 },
+        { row: 23, name: "اخبار قم", url: "https://ble.ir/akhbareghom", members: 27465, price: 600000 },
+        { row: 24, name: "اخبار قزوین", url: "https://ble.ir/akhbarghazvin", members: 24412, price: 800000 },
+        { row: 25, name: "اخبار اردبیل", url: "https://ble.ir/akhbarardebill", members: 24089, price: 700000 },
+        { row: 26, name: "اخبار زنجان", url: "https://ble.ir/akhbarzanjan", members: 23252, price: 700000 },
+        { row: 27, name: "اخبار بوشهر", url: "https://ble.ir/akhbarboushehr", members: 34349, price: 1000000 },
+        { row: 28, name: "اخبار کهگیلویه و بویر احمد", url: "https://ble.ir/akhbar_kohgiluyevaboyerahmad", members: 12423, price: 400000 }
+      ],
+      eitaa: [
+        { row: 1, name: "اخبار اصفهان", url: "https://eitaa.com/akhbareisfahan", members: 91900, price: 1400000 },
+        { row: 2, name: "اخبار سیستان و بلوچستان", url: "https://eitaa.com/akhbar_sob", members: 9010, price: 600000 },
+        { row: 3, name: "اخبار کرمانشاه", url: "https://eitaa.com/akhbare_kermanshah", members: 24185, price: 600000 },
+        { row: 4, name: "اخبار آذربایجان شرقی", url: "https://eitaa.com/azarbaijan_sharghi", members: 37921, price: 600000 },
+        { row: 5, name: "اخبار فارس", url: "https://eitaa.com/akhbarfars", members: 39825, price: 600000 },
+        { row: 6, name: "اخبار یزد", url: "https://eitaa.com/akhbar_yazd", members: 31812, price: 600000 },
+        { row: 7, name: "اخبار هرمزگان", url: "https://eitaa.com/akhbare_hormozgan", members: 15746, price: 600000 },
+        { row: 8, name: "اخبار سمنان", url: "https://eitaa.com/akhbar_semnan", members: 17207, price: 400000 },
+        { row: 9, name: "خوزستان", url: "https://eitaa.com/akhbar_khozestan", members: 17207, price: 600000 },
+        { row: 10, name: "گیلان", url: "https://eitaa.com/akhbaregilan", members: 17207, price: 600000 },
+        { row: 11, name: "مازندران", url: "https://eitaa.com/akhbarmazandaran", members: 17207, price: 1000000 },
+        { row: 12, name: "اخبار گلستان", url: "https://eitaa.com/akhbaregolestan", members: 17858, price: 600000 },
+        { row: 13, name: "اخبار ایلام", url: "https://eitaa.com/akhbarilam", members: 6996, price: 400000 },
+        { row: 14, name: "اخبار همدان", url: "https://eitaa.com/akhbarehamedan", members: 23684, price: 400000 },
+        { row: 15, name: "اخبار لرستان", url: "https://eitaa.com/akhbarlorestan", members: 26980, price: 400000 },
+        { row: 16, name: "اخبار کردستان", url: "https://eitaa.com/akhbarkordestan", members: 7861, price: 400000 },
+        { row: 17, name: "اخبار مرکزی", url: "https://eitaa.com/akhbar_markazi", members: 23178, price: 400000 },
+        { row: 18, name: "اخبار آذربایجان غربی", url: "https://eitaa.com/azarbaijan_gharbi", members: 20745, price: 600000 },
+        { row: 19, name: "اخبار خراسان شمالی", url: "https://eitaa.com/akhbarkhorasanshomali", members: 9697, price: 400000 },
+        { row: 20, name: "اخبار کرمان", url: "https://eitaa.com/kerman_news", members: 30547, price: 600000 },
+        { row: 21, name: "اخبار چهارمحال بختیاری", url: "https://eitaa.com/akhbarchaharmahalvabakhtiari", members: 12449, price: 400000 },
+        { row: 22, name: "اخبار خراسان جنوبی", url: "https://eitaa.com/akhbarkhorasanjonubi", members: 20319, price: 600000 },
+        { row: 23, name: "اخبار قم", url: "https://eitaa.com/akhbareghom", members: 32915, price: 600000 },
+        { row: 24, name: "اخبار قزوین", url: "https://eitaa.com/akhbarghazvin", members: 11919, price: 400000 },
+        { row: 25, name: "اخبار اردبیل", url: "https://eitaa.com/akhbarardebill", members: 8900, price: 400000 },
+        { row: 26, name: "اخبار زنجان", url: "https://eitaa.com/akhbarzanjan", members: 17898, price: 400000 },
+        { row: 27, name: "اخبار بوشهر", url: "https://eitaa.com/akhbarboushehr", members: 11039, price: 400000 }
+      ]
+    };
+
+    let activeCatalogPlatform = 'telegram';
+    const selectedChannelMap = new Map(); // کلید: `${platform}:${row}`
+
+    function formatFaNumber(num) {
+      return Number(num).toLocaleString('fa-IR');
+    }
+
+    function getChannelKey(platform, row) {
+      return `${platform}:${row}`;
+    }
+
+    function getShortHandle(url) {
+      try {
+        const parts = url.split('/');
+        return '@' + parts[parts.length - 1];
+      } catch (e) {
+        return url;
+      }
+    }
+
+    function switchCatalogPlatform(platform) {
+      if (!CHANNELS_CATALOG[platform]) return;
+      activeCatalogPlatform = platform;
+
+      document.querySelectorAll('.platform-tab').forEach(btn => {
+        const isCurrent = btn.getAttribute('data-platform') === platform;
+        if (isCurrent) {
+          btn.className = 'platform-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer flex items-center gap-2 bg-forest-700 text-mint-300 border border-mint-400/30';
+        } else {
+          btn.className = 'platform-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer flex items-center gap-2 bg-charcoal-900 text-gray-300 border hairline hover:border-mint-400/30';
+        }
+      });
+
+      renderChannelsTable();
+    }
+
+    function getFilteredChannels() {
+      const list = CHANNELS_CATALOG[activeCatalogPlatform] || [];
+      const searchVal = (document.getElementById('channelSearchInput')?.value || '').trim().toLowerCase();
+      const sortVal = document.getElementById('channelSortSelect')?.value || 'default';
+
+      let filtered = list.filter(item => {
+        if (!searchVal) return true;
+        return item.name.toLowerCase().includes(searchVal) || item.url.toLowerCase().includes(searchVal);
+      });
+
+      if (sortVal === 'price_asc') {
+        filtered = [...filtered].sort((a, b) => a.price - b.price);
+      } else if (sortVal === 'price_desc') {
+        filtered = [...filtered].sort((a, b) => b.price - a.price);
+      } else if (sortVal === 'members_desc') {
+        filtered = [...filtered].sort((a, b) => b.members - a.members);
+      }
+
+      return filtered;
+    }
+
+    function renderChannelsTable() {
+      const tbody = document.getElementById('channelsTableBody');
+      const metaEl = document.getElementById('channelsTableMeta');
+      const selectAllBtn = document.getElementById('selectAllVisibleBtn');
+      if (!tbody) return;
+
+      const items = getFilteredChannels();
+      const platformLabel = PLATFORM_META[activeCatalogPlatform].label;
+
+      if (items.length === 0) {
+        tbody.innerHTML = `
+          <tr>
+            <td colspan="7" class="py-10 px-5 text-center text-gray-400 text-sm">
+              کانالی با این عبارت در پیام‌رسان ${platformLabel} پیدا نشد.
+            </td>
+          </tr>
+        `;
+        if (metaEl) metaEl.textContent = `۰ کانال در پیام‌رسان ${platformLabel}`;
+        return;
+      }
+
+      let allVisibleSelected = true;
+
+      tbody.innerHTML = items.map(item => {
+        const key = getChannelKey(activeCatalogPlatform, item.row);
+        const isChecked = selectedChannelMap.has(key);
+        if (!isChecked) allVisibleSelected = false;
+
+        const singleInquiryText = `سلام، برای استعلام و رزرو تبلیغ در کانال «${item.name}» (${platformLabel} - ${item.url}) با تعرفه ویژه ${formatFaNumber(item.price)} تومان پیام می‌دهم.`;
+        const singleTelegramUrl = `https://t.me/${HUB_CONFIG.telegramId.replace(/^@/, '')}?text=${encodeURIComponent(singleInquiryText)}`;
+
+        return `
+          <tr class="${isChecked ? 'bg-forest-800/35' : 'hover:bg-white/[0.02]'} transition-colors">
+            <td class="py-3.5 px-4 text-center">
+              <input
+                type="checkbox"
+                ${isChecked ? 'checked' : ''}
+                onchange="toggleChannelSelection('${activeCatalogPlatform}', ${item.row})"
+                aria-label="انتخاب ${escapeHtml(item.name)}"
+                class="w-4 h-4 accent-emerald-400 rounded cursor-pointer"
+              />
+            </td>
+            <td class="py-3.5 px-3 text-center text-gray-500 font-medium">${formatFaNumber(item.row)}</td>
+            <td class="py-3.5 px-4 font-bold text-gray-100">${escapeHtml(item.name)}</td>
+            <td class="py-3.5 px-4">
+              <a
+                href="${item.url}"
+                target="_blank"
+                rel="noopener noreferrer"
+                dir="ltr"
+                class="inline-flex items-center gap-1 text-mint-300/90 hover:text-mint-300 hover:underline font-medium text-xs"
+              >
+                <span>${escapeHtml(getShortHandle(item.url))}</span>
+              </a>
+            </td>
+            <td class="py-3.5 px-4 text-gray-200 font-medium">${formatFaNumber(item.members)}</td>
+            <td class="py-3.5 px-4 font-bold text-gold-400">${formatFaNumber(item.price)} <span class="text-[11px] font-normal text-gray-400">تومان</span></td>
+            <td class="py-3.5 px-4 text-center">
+              <a
+                href="${singleTelegramUrl}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center px-3 py-1.5 rounded-lg bg-forest-700/80 hover:bg-mint-400 text-mint-300 hover:text-charcoal-950 border border-mint-400/25 text-xs font-bold transition-colors"
+              >
+                استعلام
+              </a>
+            </td>
+          </tr>
+        `;
+      }).join('');
+
+      if (metaEl) {
+        metaEl.textContent = `نمایش ${formatFaNumber(items.length)} کانال در پیام‌رسان ${platformLabel}`;
+      }
+      if (selectAllBtn) {
+        selectAllBtn.textContent = allVisibleSelected ? 'لغو انتخاب این تب' : 'انتخاب همه این تب';
+      }
+    }
+
+    function toggleChannelSelection(platform, row) {
+      const key = getChannelKey(platform, row);
+      if (selectedChannelMap.has(key)) {
+        selectedChannelMap.delete(key);
+      } else {
+        const channel = (CHANNELS_CATALOG[platform] || []).find(c => c.row === row);
+        if (channel) {
+          selectedChannelMap.set(key, { ...channel, platform });
+        }
+      }
+      updateSelectedChannelsBar();
+      renderChannelsTable();
+    }
+
+    function toggleSelectAllVisible() {
+      const items = getFilteredChannels();
+      if (items.length === 0) return;
+
+      const allSelected = items.every(item => selectedChannelMap.has(getChannelKey(activeCatalogPlatform, item.row)));
+
+      items.forEach(item => {
+        const key = getChannelKey(activeCatalogPlatform, item.row);
+        if (allSelected) {
+          selectedChannelMap.delete(key);
+        } else {
+          selectedChannelMap.set(key, { ...item, platform: activeCatalogPlatform });
+        }
+      });
+
+      updateSelectedChannelsBar();
+      renderChannelsTable();
+    }
+
+    function clearSelectedChannels() {
+      selectedChannelMap.clear();
+      updateSelectedChannelsBar();
+      renderChannelsTable();
+    }
+
+    function buildSelectedChannelsInquiryText() {
+      const items = Array.from(selectedChannelMap.values());
+      const totalMembers = items.reduce((sum, c) => sum + c.members, 0);
+      const totalPrice = items.reduce((sum, c) => sum + c.price, 0);
+
+      const lines = [
+        `سلام، درخواست استعلام تبلیغات گسترده برای کانال‌های زیر از ${HUB_CONFIG.brandName}:`,
+        ''
+      ];
+
+      items.forEach((item, idx) => {
+        const pLabel = PLATFORM_META[item.platform].label;
+        lines.push(`${idx + 1}. ${item.name} (${pLabel}) - تعرفه ویژه: ${formatFaNumber(item.price)} تومان`);
+      });
+
+      lines.push('');
+      lines.push(`تعداد کل کانال‌ها: ${formatFaNumber(items.length)}`);
+      lines.push(`مجموع مخاطبین: ${formatFaNumber(totalMembers)}`);
+      lines.push(`جمع کل تعرفه ویژه: ${formatFaNumber(totalPrice)} تومان`);
+
+      return lines.join('\n');
+    }
+
+    function updateSelectedChannelsBar() {
+      const bar = document.getElementById('selectedChannelsBar');
+      if (!bar) return;
+
+      const items = Array.from(selectedChannelMap.values());
+      if (items.length === 0) {
+        bar.classList.add('hidden');
+        return;
+      }
+
+      const totalMembers = items.reduce((sum, c) => sum + c.members, 0);
+      const totalPrice = items.reduce((sum, c) => sum + c.price, 0);
+
+      document.getElementById('selectedCount').textContent = `${formatFaNumber(items.length)} کانال`;
+      document.getElementById('selectedMembersTotal').textContent = formatFaNumber(totalMembers);
+      document.getElementById('selectedPriceTotal').textContent = `${formatFaNumber(totalPrice)} تومان`;
+
+      const inquiryText = buildSelectedChannelsInquiryText();
+      const tgUrl = `https://t.me/${HUB_CONFIG.telegramId.replace(/^@/, '')}?text=${encodeURIComponent(inquiryText)}`;
+      document.getElementById('sendSelectedTelegramBtn').setAttribute('href', tgUrl);
+
+      bar.classList.remove('hidden');
+    }
+
+    function copySelectedChannelsInquiry() {
+      if (selectedChannelMap.size === 0) return;
+      const text = buildSelectedChannelsInquiryText();
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.focus();
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast('لیست کانال‌های انتخابی با موفقیت کپی شد');
+      } catch (err) {
+        showToast('امکان کپی خودکار نبود؛ از دکمه ارسال در تلگرام استفاده کنید');
+      }
+      document.body.removeChild(textarea);
+    }
+
+    // برچسب فارسی سرویس‌ها برای نمایش در خلاصه سفارش
+    const SERVICE_LABELS = {
+      channel_ads: "تبلیغات گسترده در کانال‌ها",
+      inboxino: "مشاوره و راه‌اندازی اینباکسینو",
+      portal: "مشاوره مهاجرت و تخفیف ۵٪ پرتال",
+      bundle: "پکیج ترکیبی (جذب + تبدیل مشتری)"
+    };
+
+    // اعمال خودکار تنظیمات HUB_CONFIG در سراسر صفحه
+    function applyHubConfig() {
+      document.querySelectorAll('[data-config]').forEach(el => {
+        const key = el.getAttribute('data-config');
+        if (HUB_CONFIG[key]) el.textContent = HUB_CONFIG[key];
+      });
+
+      document.querySelectorAll('[data-href]').forEach(el => {
+        const key = el.getAttribute('data-href');
+        if (HUB_CONFIG[key]) el.setAttribute('href', HUB_CONFIG[key]);
+      });
+
+      document.querySelectorAll('[data-telegram]').forEach(el => {
+        const key = el.getAttribute('data-telegram');
+        if (HUB_CONFIG[key]) {
+          el.setAttribute('href', `https://t.me/${HUB_CONFIG[key].replace(/^@/, '')}`);
+        }
+      });
+    }
+
+    // ==================== انتخابگر هوشمند دغدغه ====================
+    function getNeedRecommendations() {
+      return {
+        traffic: {
+          badge: "پیشنهاد اول برای شما: تبلیغات گسترده کانالی",
+          title: "جذب سریع بازدیدکننده و تست بازار با بودجه اقتصادی",
+          description: "برای شروع سریع بدون قفل کردن بودجه سنگین، انتشار هدفمند در شبکه کانال‌های مرتبط با صنف شما بهترین نقطه ورود است. بدون درگیری با ادمین‌ها، گزارش شفاف انتشار دریافت می‌کنید.",
+          meta: [
+            { label: "خروجی مورد انتظار", value: "افزایش فوری بازدید و ورود مشتری جدید" },
+            { label: "انعطاف بودجه", value: "قابل شروع از بودجه‌های اقتصادی زیر ۳ میلیون تومان" }
+          ],
+          actionsHtml: `
+            <a href="${HUB_CONFIG.telegramUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-mint-400 hover:bg-mint-300 text-charcoal-950 font-bold text-sm transition-all">
+              <span>استعلام تبلیغات در تلگرام</span>
+            </a>
+            <button type="button" onclick="openOrderModal()" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-charcoal-900 hover:bg-charcoal-700 text-gray-200 border hairline font-semibold text-sm transition-all cursor-pointer">
+              <span>آماده‌سازی متن استعلام با فرم</span>
+            </button>
+          `
+        },
+        retention: {
+          badge: "پیشنهاد اول برای شما: اینباکسینو",
+          title: "ارسال پیام هوشمند در بله و مدیریت خودکار پیام‌رسان‌ها",
+          description: "با اینباکسینو می‌توانید در پیام‌رسان بله بر اساس جنسیت، استان و علایق رفتاری کاربران پیام انبوه هدفمند بفرستید و همزمان پاسخگویی در بله، واتساپ، روبیکا و ایتا را یکپارچه و خودکار کنید تا هیچ مشتری‌ای ریزش نکند.",
+          meta: [
+            { label: "خروجی مورد انتظار", value: "افزایش نرخ تبدیل گفتگو به خرید و فروش مجدد" },
+            { label: "پیام‌رسان‌های تحت پوشش", value: "بله، واتساپ، روبیکا و ایتا" }
+          ],
+          actionsHtml: `
+            <a href="${HUB_CONFIG.inboxinoReferralUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-mint-400 hover:bg-mint-300 text-charcoal-950 font-bold text-sm transition-all">
+              <span>ورود مستقیم به اینباکسینو</span>
+            </a>
+          `
+        },
+        infra: {
+          badge: `پیشنهاد اول برای شما: فروشگاه‌ساز پرتال (${HUB_CONFIG.portalDiscountText})`,
+          title: "مهاجرت بی‌دردسر به فروشگاه آماده یا ساخت لندینگ فروش سریع",
+          description: "اگر سایت فعلی شما کند است یا هزینه نگهداری فنی آن آزاردهنده شده، پرتال یک زیرساخت آماده، پرسرعت و پایدار در اختیارتان می‌گذارد. با ثبت‌نام از لینک همین صفحه، ۵ درصد تخفیف اختصاصی به صورت خودکار اعمال می‌شود.",
+          meta: [
+            { label: "خروجی مورد انتظار", value: "حذف کامل خطاهای فنی و افزایش سرعت خرید مشتری" },
+            { label: "امتیاز اختصاصی", value: HUB_CONFIG.portalDiscountText }
+          ],
+          actionsHtml: `
+            <a href="${HUB_CONFIG.portalReferralUrl}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-gold-400 hover:bg-gold-500 text-charcoal-950 font-bold text-sm transition-all">
+              <span>ثبت‌نام در پرتال با ۵٪ تخفیف</span>
+            </a>
+          `
+        }
+      };
+    }
+
+    function selectNeed(needKey) {
+      const recommendations = getNeedRecommendations();
+      const data = recommendations[needKey];
+      if (!data) return;
+
+      // به‌روزرسانی ظاهر کارت‌های انتخابی
+      document.querySelectorAll('.need-card').forEach(card => {
+        const isSelected = card.getAttribute('data-need') === needKey;
+        const indicator = card.querySelector('.need-indicator');
+        const dot = indicator.querySelector('span');
+
+        if (isSelected) {
+          card.classList.add('border-mint-400', 'bg-forest-800/40');
+          card.classList.remove('hairline', 'bg-charcoal-800');
+          indicator.classList.add('border-mint-400');
+          indicator.classList.remove('border-gray-600');
+          dot.classList.remove('opacity-0');
+        } else {
+          card.classList.remove('border-mint-400', 'bg-forest-800/40');
+          card.classList.add('hairline', 'bg-charcoal-800');
+          indicator.classList.remove('border-mint-400');
+          indicator.classList.add('border-gray-600');
+          dot.classList.add('opacity-0');
+        }
+      });
+
+      // رندر پنل پیشنهاد
+      const panel = document.getElementById('recommendationPanel');
+      panel.classList.remove('animate-fade-slide');
+      void panel.offsetWidth; // ریست انیمیشن
+      panel.classList.add('animate-fade-slide');
+
+      panel.innerHTML = `
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div class="space-y-4 max-w-2xl">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-charcoal-900/80 border border-mint-400/25 text-mint-300 text-xs font-bold">
+              ${data.badge}
+            </span>
+            <h3 class="text-xl sm:text-2xl font-extrabold text-gray-100 leading-snug">${data.title}</h3>
+            <p class="text-sm text-gray-300 leading-relaxed">${data.description}</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+              ${data.meta.map(item => `
+                <div class="p-3.5 rounded-xl bg-charcoal-900/70 border hairline">
+                  <div class="text-[11px] text-gray-400 mb-1">${item.label}</div>
+                  <div class="text-xs sm:text-sm font-bold text-gray-100">${item.value}</div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+          <div class="flex flex-col sm:flex-row lg:flex-col gap-3 shrink-0">
+            ${data.actionsHtml}
+          </div>
+        </div>
+      `;
+    }
+
+    // ==================== تب‌های جدول مقایسه ====================
+    function switchComparisonTab(tab) {
+      const btnHub = document.getElementById('tabBtnHub');
+      const btnChannels = document.getElementById('tabBtnChannels');
+      const tableHub = document.getElementById('tableHub');
+      const tableChannels = document.getElementById('tableChannels');
+
+      if (tab === 'hub') {
+        btnHub.className = 'px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer bg-forest-700 text-mint-300 shadow';
+        btnChannels.className = 'px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer text-gray-400 hover:text-gray-200';
+        tableHub.classList.remove('hidden');
+        tableChannels.classList.add('hidden');
+      } else {
+        btnChannels.className = 'px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer bg-forest-700 text-mint-300 shadow';
+        btnHub.className = 'px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer text-gray-400 hover:text-gray-200';
+        tableChannels.classList.remove('hidden');
+        tableHub.classList.add('hidden');
+      }
+    }
+
+    // ==================== مدیریت مودال و فرم سفارش ====================
+    function openOrderModal(preselectedArea = '') {
+      const modal = document.getElementById('orderModal');
+      const form = document.getElementById('modalOrderForm');
+      const resultBox = document.getElementById('modalOrderResult');
+
+      // بازنشانی نمایش فرم
+      form.classList.remove('hidden');
+      resultBox.classList.add('hidden');
+      form.querySelector('.form-error').classList.add('hidden');
+
+      const areaInput = form.querySelector('input[name="targetArea"]');
+      if (areaInput && preselectedArea) {
+        areaInput.value = preselectedArea;
+      }
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+
+      // بستن منوی موبایل در صورت باز بودن
+      closeMobileMenu();
+    }
+
+    function closeOrderModal() {
+      const modal = document.getElementById('orderModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    // پردازش یکپارچه هر دو فرم استعلام تبلیغات گسترده (داخلی و مودال)
+    function handleOrderSubmit(event, resultContainerId) {
+      event.preventDefault();
+      const form = event.target;
+      const errorBox = form.querySelector('.form-error');
+
+      const fullName = form.querySelector('[name="fullName"]').value.trim();
+      const storeName = form.querySelector('[name="storeName"]').value.trim();
+      const contact = form.querySelector('[name="contact"]').value.trim();
+      const targetAreaEl = form.querySelector('[name="targetArea"]');
+      const targetArea = targetAreaEl ? targetAreaEl.value.trim() : '';
+      const notes = form.querySelector('[name="notes"]').value.trim();
+      const budgetRadio = form.querySelector('input[name="budget"]:checked');
+      const budget = budgetRadio ? budgetRadio.value : null;
+
+      // اعتبارسنجی فیلدهای اجباری
+      if (!fullName || !storeName || !contact) {
+        errorBox.textContent = "لطفاً نام، نام فروشگاه و شماره تماس یا آیدی تلگرام خود را وارد کنید.";
+        errorBox.classList.remove('hidden');
+        return;
+      }
+
+      errorBox.classList.add('hidden');
+
+      // ساخت متن ساختاریافته استعلام تبلیغات گسترده
+      const lines = [
+        `درخواست استعلام تبلیغات گسترده از ${HUB_CONFIG.brandName}`,
+        `نام و نام خانوادگی: ${fullName}`,
+        `فروشگاه / سایت: ${storeName}`,
+        `راه ارتباطی: ${contact}`
+      ];
+      if (targetArea) lines.push(`استان / کانال مدنظر: ${targetArea}`);
+      if (budget) lines.push(`بودجه تقریبی: ${budget}`);
+      if (notes) lines.push(`توضیحات: ${notes}`);
+
+      const summaryText = lines.join('\n');
+      const encodedText = encodeURIComponent(summaryText);
+      const telegramUrl = `https://t.me/${HUB_CONFIG.telegramId.replace(/^@/, '')}?text=${encodedText}`;
+
+      // ذخیره متن در ویژگی دیتای دکمه کپی
+      const resultContainer = document.getElementById(resultContainerId);
+      resultContainer.innerHTML = `
+        <div class="rounded-2xl bg-forest-900/60 border border-mint-400/30 p-5 sm:p-6 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-mint-400/15 text-mint-400 flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+            </div>
+            <div>
+              <h4 class="text-base font-bold text-gray-100">متن استعلام شما آماده شد</h4>
+              <p class="text-xs text-gray-400 mt-0.5">برای استعلام سریع و رزرو، متن زیر را مستقیم در تلگرام ارسال کنید.</p>
+            </div>
+          </div>
+
+          <pre class="whitespace-pre-wrap font-sans text-xs sm:text-sm text-gray-200 bg-charcoal-900/90 border hairline rounded-xl p-4 leading-relaxed">${escapeHtml(summaryText)}</pre>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
+            <button
+              type="button"
+              onclick="copySummaryText(this)"
+              data-summary="${encodeURIComponent(summaryText)}"
+              class="py-3 px-4 rounded-xl bg-charcoal-800 hover:bg-charcoal-700 border hairline text-gray-100 text-xs font-bold transition-colors cursor-pointer"
+            >
+              کپی متن استعلام
+            </button>
+            <a
+              href="${telegramUrl}"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="py-3 px-4 rounded-xl bg-mint-400 hover:bg-mint-300 text-charcoal-950 text-xs font-bold text-center transition-colors"
+            >
+              ارسال مستقیم در تلگرام
+            </a>
+          </div>
+        </div>
+      `;
+
+      resultContainer.classList.remove('hidden');
+      if (resultContainerId === 'modalOrderResult') {
+        form.classList.add('hidden');
+      }
+    }
+
+    // جلوگیری از تزریق HTML در خلاصه سفارش
+    function escapeHtml(str) {
+      return str
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+    }
+
+    // کپی مطمئن متن در کلیپ‌بورد (سازگار با محیط‌های iFrame)
+    function copySummaryText(btn) {
+      const text = decodeURIComponent(btn.getAttribute('data-summary') || '');
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.focus();
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast('خلاصه سفارش با موفقیت کپی شد');
+      } catch (err) {
+        showToast('امکان کپی خودکار نبود؛ لطفاً متن را دستی کپی کنید');
+      }
+      document.body.removeChild(textarea);
+    }
+
+    // نمایش اعلان کوتاه
+    let toastTimer;
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const msgEl = document.getElementById('toastMessage');
+      msgEl.textContent = message;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 2800);
+    }
+
+    // ==================== آکاردئون سوالات متداول ====================
+    function toggleFaq(button) {
+      const item = button.closest('.faq-item');
+      const content = item.querySelector('.faq-content');
+      const icon = item.querySelector('.faq-icon');
+      const isOpen = !content.classList.contains('hidden');
+
+      // بستن سایر موارد برای ظاهر تمیزتر
+      document.querySelectorAll('.faq-item').forEach(other => {
+        other.querySelector('.faq-content').classList.add('hidden');
+        other.querySelector('.faq-icon').classList.remove('rotate-180');
+      });
+
+      if (!isOpen) {
+        content.classList.remove('hidden');
+        icon.classList.add('rotate-180');
+      }
+    }
+
+    // ==================== منوی موبایل ====================
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const menuIconOpen = document.getElementById('menuIconOpen');
+    const menuIconClose = document.getElementById('menuIconClose');
+
+    function closeMobileMenu() {
+      mobileMenu.classList.add('hidden');
+      menuIconOpen.classList.remove('hidden');
+      menuIconClose.classList.add('hidden');
+    }
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden', !isHidden);
+      menuIconOpen.classList.toggle('hidden', isHidden);
+      menuIconClose.classList.toggle('hidden', !isHidden);
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', closeMobileMenu);
+    });
+
+    // بستن مودال با کلیک روی پس‌زمینه تیره
+    document.getElementById('orderModal').addEventListener('click', (e) => {
+      if (e.target.id === 'orderModal') closeOrderModal();
+    });
+
+    // مقداردهی اولیه پس از بارگذاری صفحه
+    document.addEventListener('DOMContentLoaded', () => {
+      applyHubConfig();
+      selectNeed('traffic'); // انتخاب پیش‌فرض اولین دغدغه
+      renderChannelsTable(); // رندر اولیه لیست کانال‌های استانی
+
+      document.getElementById('inlineOrderForm').addEventListener('submit', (e) => {
+        handleOrderSubmit(e, 'inlineOrderResult');
+      });
+
+      document.getElementById('modalOrderForm').addEventListener('submit', (e) => {
+        handleOrderSubmit(e, 'modalOrderResult');
+      });
+    });
+  </script>
+</body>
+</html>
